@@ -1,0 +1,11 @@
+public class hello()
+{
+hello(){
+system.out.printl("Amogh");
+
+}
+}
+public static void main(String []args)
+{
+new hello();
+}
